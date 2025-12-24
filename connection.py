@@ -5,7 +5,7 @@ def get_connection():
 
         dbname='menu',
         user='postgres',
-        password=1705,
+        password=,
         host='localhost',
         port=5432
     )
